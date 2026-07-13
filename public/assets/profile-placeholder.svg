@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Black and white designer portrait placeholder</title>
+  <desc id="desc">An editorial grayscale half-body portrait illustration to be replaced with a real designer photo.</desc>
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f3ef"/><stop offset=".55" stop-color="#c6c6c0"/><stop offset="1" stop-color="#74746f"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#444440"/><stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <clipPath id="face"><path d="M358 276c39-73 157-92 227-30 67 59 73 184 28 278-38 81-106 126-174 96-67-29-105-128-105-212 0-49 7-94 24-132Z"/></clipPath>
+  </defs>
+  <path fill="url(#shirt)" d="M116 1200c16-241 83-417 224-492 73-39 132-46 189-37 178 28 265 214 282 529H116Z"/>
+  <path fill="#232321" d="M318 760c26-77 54-123 123-133 87-13 143 46 170 148l-83 75-133-8-77-82Z"/>
+  <path fill="url(#skin)" d="M422 583h153v183c-39 54-121 57-166 0l13-183Z"/>
+  <path fill="#93938d" d="M423 593c43 54 103 61 153 19v45c-48 45-113 42-159-1l6-63Z"/>
+  <path fill="url(#skin)" d="M358 276c39-73 157-92 227-30 67 59 73 184 28 278-38 81-106 126-174 96-67-29-105-128-105-212 0-49 7-94 24-132Z"/>
+  <g clip-path="url(#face)">
+    <path fill="#7f7f79" d="M504 178h181v488H498c61-68 64-170 42-272-13-63-30-139-36-216Z" opacity=".48"/>
+    <path fill="#e8e8e3" d="M326 313c62-49 118-49 172-24-34 20-57 61-64 119-8 72 17 139 61 206-104-2-181-167-169-301Z" opacity=".55"/>
+  </g>
+  <path fill="#111" d="M326 339c4-143 94-225 207-196 88 23 132 97 123 197-31-20-57-49-72-90-45 59-123 90-258 89Z"/>
+  <path fill="#20201e" d="M321 330c-20 97 0 170 39 223l27-33c-35-78-37-137-18-195l-48 5Z"/>
+  <ellipse cx="445" cy="417" rx="18" ry="10" fill="#2a2a28"/>
+  <ellipse cx="563" cy="413" rx="18" ry="10" fill="#2a2a28"/>
+  <path d="M493 412c-6 49-12 78-23 102 21 11 40 10 58-2" fill="none" stroke="#5c5c58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M435 550c48 26 95 24 135-8" fill="none" stroke="#333331" stroke-width="9" stroke-linecap="round"/>
+  <path fill="#f5f5f2" d="M222 1177c32-165 82-280 165-348l91 160 86-161c101 74 154 191 174 349H222Z"/>
+  <path fill="#111" d="m384 828 93 161-67 188H278c10-147 40-263 106-349Zm181 0-88 161 66 188h195c-19-154-75-272-173-349Z"/>
+  <path d="M447 990h62v187h-62z" fill="#5f5f5b"/>
+  <path d="M289 1168c70-51 139-70 204-54 59 14 113 33 190 54" fill="none" stroke="#858580" stroke-width="10" opacity=".35"/>
+</svg>
